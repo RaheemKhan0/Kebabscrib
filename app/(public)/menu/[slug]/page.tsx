@@ -4,23 +4,11 @@ import Image from "next/image";
 import Link from "next/link";
 import connectMongodb from "@lib/mongodb";
 import MenuItem from "@model/menu_items";
+import { DELIVERY_PLATFORMS } from "@lib/links";
 
 const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.kebabscrib.ae";
 
-const DELIVERY_PLATFORMS = [
-  {
-    name: "Talabat",
-    href: "https://www.talabat.com/uae/restaurant/612274/kebabs-crib?aid=1272",
-  },
-  { name: "Careem", href: "https://url.careem.com/uMo8iNUqyKMLA" },
-  {
-    name: "Deliveroo",
-    href: "https://deliveroo.ae/menu/dubai/marina/kebabs-crib?utm_campaign=organic&utm_medium=referrer&utm_source=menu_share",
-  },
-  { name: "Noon", href: "https://food.noon.com/uae-en/outlet/KBBSCR2LUQ/" },
-  { name: "Keeta", href: "https://url-eu.mykeeta.com/JzHpPofz" },
-];
 
 const optimizeUrl = (url: string, width = 1600) =>
   url.replace("/upload/", `/upload/w_${width},q_auto,f_auto/`);

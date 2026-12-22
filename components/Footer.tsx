@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
-import { FaInstagram, FaFacebookF } from "react-icons/fa";
+import { FaInstagram, FaFacebookF, FaTiktok } from "react-icons/fa";
+import { DELIVERY_PLATFORMS, SOCIALS } from "@lib/links";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
@@ -8,13 +9,6 @@ const NAV_LINKS = [
   { label: "Contact", href: "/contactus" },
 ];
 
-const DELIVERY_PLATFORMS = [
-  { name: "Talabat",   href: "https://www.talabat.com/uae/restaurant/612274/kebabs-crib?aid=1272" },
-  { name: "Careem",    href: "https://url.careem.com/uMo8iNUqyKMLA" },
-  { name: "Deliveroo", href: "https://deliveroo.ae/menu/dubai/marina/kebabs-crib?utm_campaign=organic&utm_medium=referrer&utm_source=menu_share" },
-  { name: "Noon",      href: "https://food.noon.com/uae-en/outlet/KBBSCR2LUQ/" },
-  { name: "Keeta",     href: "https://url-eu.mykeeta.com/JzHpPofz" },
-];
 
 const Footer = () => {
   return (
@@ -49,7 +43,7 @@ const Footer = () => {
               </h3>
               <div className="flex gap-3">
                 <a
-                  href="https://www.instagram.com/kebabscrib"
+                  href={SOCIALS.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
@@ -60,7 +54,7 @@ const Footer = () => {
                   <FaInstagram className="w-5 h-5" />
                 </a>
                 <a
-                  href="https://www.facebook.com/Kebabscrib/"
+                  href={SOCIALS.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
@@ -70,6 +64,19 @@ const Footer = () => {
                 >
                   <FaFacebookF className="w-4 h-4" />
                 </a>
+                {SOCIALS.tiktok && (
+                <a
+                  href={SOCIALS.tiktok}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="TikTok"
+                  className="flex h-10 w-10 items-center justify-center rounded-full
+                    bg-EggShell/10 text-EggShell/70 transition-all duration-200
+                    hover:bg-KC_PEACH hover:text-KC_RED hover:scale-105"
+                >
+                  <FaTiktok className="w-4 h-4" />
+                </a>
+                )}
               </div>
             </div>
           </div>
@@ -103,7 +110,7 @@ const Footer = () => {
             </h3>
             <div className="flex gap-3">
               <a
-                href="https://www.instagram.com/kebabscrib"
+                href={SOCIALS.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
@@ -114,7 +121,7 @@ const Footer = () => {
                 <FaInstagram className="w-5 h-5" />
               </a>
               <a
-                href="https://www.facebook.com/Kebabscrib/"
+                href={SOCIALS.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -124,6 +131,19 @@ const Footer = () => {
               >
                 <FaFacebookF className="w-4 h-4" />
               </a>
+                {SOCIALS.tiktok && (
+                <a
+                  href={SOCIALS.tiktok}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="TikTok"
+                  className="flex h-10 w-10 items-center justify-center rounded-full
+                    bg-EggShell/10 text-EggShell/70 transition-all duration-200
+                    hover:bg-KC_PEACH hover:text-KC_RED hover:scale-105"
+                >
+                  <FaTiktok className="w-4 h-4" />
+                </a>
+                )}
             </div>
           </div>
 

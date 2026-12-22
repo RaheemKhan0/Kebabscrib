@@ -1,10 +1,6 @@
-const MAP_EMBED_URL =
-  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.6!2d55.13!3d25.08!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDA0JzQ4LjAiTiA1NcKwMDcnNDguMCJF!5e0!3m2!1sen!2sae!4v1700000000000!5m2!1sen!2sae";
+import { MAP_EMBED_URL, DIRECTIONS_URL, WHATSAPP_URL, PHONE_DISPLAY, PHONE_HREF } from "@lib/links";
 
-const GOOGLE_MAPS_LINK =
-  "https://www.google.com/maps/dir//Shop+1,+Marina+View+Tower+A,+Dubai+Marina,+Dubai";
-
-const LocationStrip = () => {
+const LocationStrip = ({ title = "In the Heart of Dubai Marina" }: { title?: string }) => {
   return (
     <section className="w-full">
       <div className="mx-auto max-w-screen-xl px-6 sm:px-10 lg:px-16">
@@ -15,7 +11,7 @@ const LocationStrip = () => {
             className="font-bold text-KC_GREEN font-wildysans leading-tight"
             style={{ fontSize: "clamp(2rem, 4.5vw, 3.5rem)" }}
           >
-            In the Heart of Dubai Marina
+            {title}
           </h2>
           <div className="mx-auto mt-5 h-px w-16 bg-KC_GREEN/15" />
         </div>
@@ -79,10 +75,10 @@ const LocationStrip = () => {
                 Contact
               </p>
               <div className="space-y-2 text-sm font-parkinsans">
-                <a href="tel:044318050" className="block text-KC_GREEN/70 hover:text-KC_PEACH transition-colors">
-                  04 431 8050
+                <a href={PHONE_HREF} className="block text-KC_GREEN/70 hover:text-KC_PEACH transition-colors">
+                  {PHONE_DISPLAY}
                 </a>
-                <a href="https://wa.me/971543354066" target="_blank" rel="noopener noreferrer"
+                <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-KC_GREEN/70 hover:text-KC_PEACH transition-colors">
                   WhatsApp
                 </a>
@@ -91,7 +87,7 @@ const LocationStrip = () => {
 
             {/* CTA */}
             <a
-              href={GOOGLE_MAPS_LINK}
+              href={DIRECTIONS_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-KC_PEACH px-8 py-3.5
