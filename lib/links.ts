@@ -24,5 +24,5 @@ export const DELIVERY_PLATFORMS: Platform[] = [
 export const SOCIALS = {
   instagram: "https://www.instagram.com/kebabscrib",
   facebook: "https://www.facebook.com/Kebabscrib/",
-  tiktok: "",
+  tiktok: "https://www.tiktok.com/@kebabs.crib",
 };
