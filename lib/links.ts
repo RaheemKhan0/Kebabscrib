@@ -15,7 +15,7 @@ export type Platform = { name: string; href: string; bg: string; fg: string; log
 
 export const DELIVERY_PLATFORMS: Platform[] = [
   { name: "Talabat", href: "https://www.talabat.com/uae/restaurant/612274/kebabs-crib?aid=1272", bg: "#FF5A00", fg: "#FFFFFF", logo: "/delivery/talabat.png" },
-  { name: "Careem", href: "", bg: "#005C3F", fg: "#FFFFFF", logo: "/delivery/careem.png" },
+  { name: "Careem", href: "https://www.careem.com/en-ae/food/city/dubai/outlet/kebab-s-crib-1012124/", bg: "#005C3F", fg: "#FFFFFF", logo: "/delivery/careem.png" },
   { name: "Deliveroo", href: "https://deliveroo.ae/menu/dubai/marina/kebabs-crib?utm_campaign=organic&utm_medium=referrer&utm_source=menu_share", bg: "#00CCBC", fg: "#FFFFFF", logo: "/delivery/deliveroo.png" },
   { name: "Noon", href: "https://food.noon.com/uae-en/outlet/KBBSCR2LUQ/", bg: "#FCEE12", fg: "#404040", logo: "/delivery/noon.png" },
   { name: "Keeta", href: "https://url-eu.mykeeta.com/JzHpPofz", bg: "#FFE11B", fg: "#1A1A1A", logo: "/delivery/keeta.svg" },
