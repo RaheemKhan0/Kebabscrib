@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect } from "react";
 import Image from "next/image";
+import { DELIVERY_PLATFORMS } from "@lib/links";
 
 interface MenuItem {
   _id: string;
@@ -11,13 +12,6 @@ interface MenuItem {
   item_img_url?: string;
 }
 
-const DELIVERY_PLATFORMS = [
-  { name: "Talabat",    href: "https://www.talabat.com/uae/restaurant/612274/kebabs-crib?aid=1272" },
-  { name: "Careem",     href: "https://url.careem.com/uMo8iNUqyKMLA" },
-  { name: "Deliveroo",  href: "https://deliveroo.ae/menu/dubai/marina/kebabs-crib?utm_campaign=organic&utm_medium=referrer&utm_source=menu_share" },
-  { name: "Noon",       href: "https://food.noon.com/uae-en/outlet/KBBSCR2LUQ/" },
-  { name: "Keeta",      href: "https://url-eu.mykeeta.com/JzHpPofz" },
-];
 
 const optimizeUrl = (url: string) =>
   url.replace("/upload/", "/upload/w_1000,q_auto,f_auto/");
